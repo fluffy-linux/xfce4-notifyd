@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/sw/bash/bin/bash
 
 echo "Setting coredump location to /tmp"
 echo '/tmp/core_%e.%p' | sudo tee /proc/sys/kernel/core_pattern

@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/sw/bash/bin/bash
 
 LOG_FILE="$HOME/.cache/xfce4/notifyd/log"
 LOG_ENABLED=$(xfconf-query -c xfce4-notifyd -p /notification-log)
